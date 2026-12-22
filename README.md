@@ -68,11 +68,11 @@ Reading the crypto-native middle-market finance stack through one lens: public j
 ### Recent Blog Posts
 
 <!-- blog starts -->
+* [AI Is Reshaping Accounting Economics—Not Just Speed](https://jayschulman.com/blog/ai-is-reshaping-accounting-economicsnot-just-speed)
 * [Stop Anthropomorphizing AI—What We Actually See](https://jayschulman.com/blog/stop-anthropomorphizing-aiwhat-we-actually-see)
 * [SEC Crypto Custody Rules: What Financial Leaders Must Know](https://jayschulman.com/blog/sec-crypto-custody-rules-what-financial-leaders-must-know)
 * [Quantum Cryptography: Move From Conference Talk to Action](https://jayschulman.com/blog/quantum-cryptography-move-from-conference-talk-to-action)
 * [The Silent Risk: When AI Agents Stop Tolerating Sticky Deposits](https://jayschulman.com/blog/the-silent-risk-when-ai-agents-stop-tolerating-sticky-deposits)
-* [AI Security: Why Human-Speed Defense Isn't Enough](https://jayschulman.com/blog/ai-security-why-human-speed-defense-isnt-enough)
 <!-- blog ends -->
 
 </td><td valign="top">
@@ -90,5 +90,5 @@ Reading the crypto-native middle-market finance stack through one lens: public j
 This `README.md` is patterned after [@simonw](https://twitter.com/simonw)'s [readme](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/). You should make one!
 
 <!-- date starts -->
-Generated on `December 21, 2026`
+Generated on `December 22, 2026`
 <!-- date ends -->
